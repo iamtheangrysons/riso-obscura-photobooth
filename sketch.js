@@ -23,7 +23,6 @@ function setup() {
   canvas.parent("canvas-holder");
   capture = createCapture(VIDEO);
   capture.size(200, 200);
-  // capture.size(width / resolution, height / resolution);
   capture.hide();
   noStroke();
   noSmooth();
